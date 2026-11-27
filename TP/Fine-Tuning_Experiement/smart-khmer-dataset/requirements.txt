@@ -1,0 +1,13 @@
+
+# Web scraping
+playwright
+
+# Data processing
+pandas
+numpy
+
+# Data cleaning
+regex
+
+# Dataset handling
+tqdm
